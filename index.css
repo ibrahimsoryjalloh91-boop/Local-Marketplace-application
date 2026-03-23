@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    background-image: url("download.jpg");
+    background-size: cover;        /* makes image fill the whole page */
+    background-position: center;   /* centers the image */
+    background-repeat: no-repeat;  /* prevents repeating */
+    
+}
+.text {
+    color: rgb(255, 8, 0);
+    text-decoration-color: blue;
+}
+
+header {
+    background: green;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero button:hover {
+    background: darkgreen;
+}
+.image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
